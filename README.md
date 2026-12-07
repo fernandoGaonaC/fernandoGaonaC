@@ -63,4 +63,3 @@ const developer = {
   <source media="(prefers-color-scheme: light)" srcset="https://vercel.app">
   <img alt="Estadísticas de GitHub" src="https://vercel.app">
 </picture>
-
