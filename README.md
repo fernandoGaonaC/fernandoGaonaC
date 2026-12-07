@@ -1,5 +1,5 @@
-¡Hola! Soy Edison Fernando Gaona Cupa 👋
-💻 Desarrollador Full Stack | React & Spring Boot
+¡Hola! Soy Edison Fernando Gaona Cupa 
+Desarrollador Full Stack | React & Spring Boot
 
 <p align="left">
 <a href="https://www.linkedin.com/" target="_blank">
@@ -15,26 +15,26 @@
 
 Soy un desarrollador apasionado por construir soluciones escalables y resolver problemas complejos mediante código limpio. Actualmente me enfoco en el desarrollo Full Stack con React y Spring Boot, buscando nuevas oportunidades donde aportar valor desde el primer día.
 
-🛠️ Tecnologías y Herramientas
-🎨 Frontend
+ Tecnologías y Herramientas
+ Frontend
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,bootstrap&theme=dark" alt="Frontend Skills"/>
 </p>
 
-⚙️ Backend & Bases de Datos
+ Backend & Bases de Datos
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,mysql,postgres,mongodb&theme=dark" alt="Backend Skills"/>
 </p>
 
-🔧 Herramientas & DevOps
+ Herramientas & DevOps
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea,linux&theme=dark" alt="Tools and DevOps"/>
 </p>
 
-👨‍💻 Sobre mí
+ Sobre mí
 javascript
 const developer = {
   nombre: "Edison Fernando Gaona Cupa",
@@ -57,22 +57,22 @@ const developer = {
 
 <p align="center">
 <img
-src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+src="https://github-readme-stats.vercel.app/api?username=fernandoGaonaC&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
 alt="Estadísticas de GitHub"
 height="180"
 />
 <img
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernandoGaonaC&layout=compact&theme=tokyonight&hide_border=true"
 alt="Lenguajes más utilizados"
 height="180"
 />
 </p>
 
-🔥 Racha de contribuciones
+ Racha de contribuciones
 
 <p align="center">
 <img
-src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=tokyonight&hide_border=true"
+src="https://streak-stats.demolab.com?user=fernandoGaonaC&theme=tokyonight&hide_border=true"
 alt="GitHub Streak Stats"
 />
 </p>
